@@ -21,3 +21,15 @@ For each password position, the script:
 1. Checks whether the password has ended.
 2. Uses binary search to determine the character.
 3. Moves to the next position.
+
+## Adaptability
+
+The script's core logic can be adapted to different blind SQL injection
+techniques and lab environments.
+
+For example, the true/false detection can be changed from an HTTP response
+indicator, such as a `500` status code, to a time-based indicator using a
+database delay function such as `pg_sleep()`.
+
+The SQL syntax and response-detection logic need to be adjusted depending
+on the database and the specific lab.
